@@ -33,8 +33,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 
 ### 🎨 Styling & UI
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=flat&logo=mui&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ### 🧰 Tools
@@ -51,7 +50,7 @@
 const soufiane = {
   role: "Frontend Web Developer",
   skills: ["HTML", "CSS", "JavaScript", "React"],
-  styling: ["TailwindCSS", "Sass"],
+  styling: ["Material UI"],
   tools: ["Git", "VS Code", "Figma", "Chrome DevTools"],
   focus: "Building responsive & user-friendly interfaces"
 };
@@ -81,9 +80,8 @@ const soufiane = {
 
 ## ⚡ Code Cycle
 
-😵‍💫 CSS مش راضي يخدم  
-😤 Debug  
-😌 خدم  
-🤯 ما عارفش علاش خدم 😂
-
+😵‍💫 CSS ما بغا يطبق  
+😤 Inspect  
+😌 تصلحات  
+🤯 ما عارفش كيفاش 😂
 
